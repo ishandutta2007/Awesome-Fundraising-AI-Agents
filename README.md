@@ -62,6 +62,7 @@ This repository is a comprehensive guide to the **AI Fundraising Agent** ecosyst
 | **[PitchBook AI](https://pitchbook.com/)** | ~$12,000/year | No Free Tier (Enterprise) | Institutional-grade data and AI Navigator. |
 | **[Fundwave Dealflow](https://fundwave.com/)** | $50/mo | No Free Tier | VC deal flow management and AI workflows. |
 | **DealFlow AI** | $245/mo | No Free Tier | Advanced CRM for high-volume deal management. |
+| **[Creditable MCP](https://creditable.vc/agents)** | Free hosted MCP server | No API key required | Search investor pitch requirements and validate a submission. Sending is limited to Creditable and requires founder approval. |
 
 ---
 
