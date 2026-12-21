@@ -54,6 +54,7 @@ This repository is a comprehensive guide to the **AI Fundraising Agent** ecosyst
 | **[Lyncbuild](https://lyncbuild.com/)** | TBD (Paid coming) | **Early Access**: All core features free | Intelligent matching and outreach management. |
 | **[ConsultFlow AI](https://consultflow.ai/)** | Custom / Project | **Freemium**: Limited triage/outreach | AI agent for investor research and scheduling. |
 | **[DcernX](https://dcernx.com/)** | Contact Sales | **Freemium**: Profile & search access | VC operating system for high-quality discovery. |
+| [ReMynd](https://remyndai.com) | Freemium | Freemium | Local photographic memory for your Mac and your AI agents. |
 
 ### 🏢 Advanced & Specialized Platforms
 
